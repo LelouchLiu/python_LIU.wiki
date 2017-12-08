@@ -54,6 +54,7 @@ for para in doc.paragraphs :
 
 
 ##### 1. 使用.msi文件安装
+这一部分可以自行查看网上教程[cx_freeze打包文件](http://www.jianshu.com/p/d4e331770e60)
 ##### 2. 使用cx_freeze包打包
 可以使用`pip install cx_freeze`直接下载，也可以在[pypi](https://pypi.python.org/pypi?:action=display&name=cx_Freeze&version=5.0.2)上直接下载.whl文件安装，注意要下载和你python版本匹配的文件。[documentation](https://cx-freeze.readthedocs.io/en/latest/)
 
