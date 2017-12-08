@@ -34,6 +34,7 @@ for para in doc.paragraphs :
 ***
 ### 二 python对rar压缩文件操作
 > 在解压文件时发现python支持解压的内置模块只有zipfile，对于rar文件需要使用第三方包进行操作，于是在网上下载了rarfile，选择它的原因就是因为他有着和zipfile类似的语法。但是单纯的rarfile只能查询包中的文件名，而解压的话会报错：`rarfile.RarCannotExec: Unrar not installed? (rarfile.UNRAR_TOOL='unrar')`这是因为缺少了unrar.exe文件。
+
 ```python
     # Set to full path of unrar.exe if it is not in PATH
     #rarfile.UNRAR_TOOL = "unrar"
@@ -55,6 +56,7 @@ for para in doc.paragraphs :
 ##### 1. 使用.msi文件安装
 ##### 2. 使用cx_freeze包打包
 可以使用`pip install cx_freeze`直接下载，也可以在[pypi](https://pypi.python.org/pypi?:action=display&name=cx_Freeze&version=5.0.2)上直接下载.whl文件安装，注意要下载和你python版本匹配的文件。[documentation](https://cx-freeze.readthedocs.io/en/latest/)
+
 ```python
 import sys,os
 from cx_Freeze import setup, Executable
